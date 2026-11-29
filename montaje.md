@@ -2,13 +2,12 @@
 
 El ordenador de practicas puede estar averiado. No se exige que arranque.
 
-**Fecha:** ____________________  **Puesto:** ____________________  **Equipo / etiqueta:** ____________________
+**Fecha:** ________  **Puesto:** ________  **Equipo / etiqueta:** _______
 
 **Integrante 1 - Nombre y apellidos:** Maisara Itzayana Aldana Aguilar
 
 **Integrante 2 - Nombre y apellidos:** Morena Macias Pecvecc
 
-**Integrante 3 - Nombre y apellidos (si procede):** ____________________
 
 ## 2. Recepcion e inspeccion visual - Equipo A
 
@@ -31,6 +30,10 @@ No se conocen sintomas de funcionamiento, puesto que el equipo se recibio ya des
 
 No abrir la fuente. No forzar piezas. Ante danos o baterias, avisar al profesor.
 
+![Torre vista trasera con etiqueta y conectores](images/01_torre_vista_trasera_etiqueta_y_conectores.jpeg)
+![Apertura, retirando la tapa de la carcasa](images/02_apertura_retirando_tapa_carcasa.jpeg)
+![Interior inicial: placa, CPU, RAM y cables](images/05_interior_inicial_placa_cpu_ram_cables.jpeg)
+
 ## 4. Componentes identificados - Equipo A
 
 Anotad lo que podais verificar. Si no se distingue, escribid "no identificado".
@@ -44,6 +47,13 @@ Anotad lo que podais verificar. Si no se distingue, escribid "no identificado".
 | Fuente | PowerMan (In Win) IP-S300EF7-2H | |
 | Disipador / ventilador | Intel (Foxconn) | |
 | Tarjetas / otros | Tarjeta WLAN PCI-E | |
+
+![Placa base Gigabyte GA-B85M-DS3H](images/18_placa_base_Gigabyte_GA-B85M-DS3H_fuera_de_la_torre.jpeg)
+![CPU Celeron G1840 limpia en el socket](images/12_cpu_Celeron_G1840_limpia_en_socket.jpeg)
+![RAM Crucial 2GB DDR3](images/07_ram_Crucial_2GB_DDR3_etiqueta.jpeg)
+![HDD Seagate Barracuda 7200.10 160GB](images/15_HDD_Seagate_Barracuda_7200.10_160GB_etiqueta.jpeg)
+![Disipador Intel con pasta térmica](images/08_disipador_Intel_retirado_con_pasta_termica.jpeg)
+![Tarjeta WLAN PCIe 300Mbps](images/17_tarjeta_WLAN_PCIe_300Mbps.jpeg)
 
 ## 5. Conexiones y observaciones - Equipo A
 
@@ -60,9 +70,9 @@ Identificad y marcad las conexiones presentes y comprobadas:
 
 Ninguno
 
-**Fotografias de referencia (nombre de archivo o ubicacion):**
-
-________________________________________________________________________
+![Conector de 24 pines de la fuente desconectado](images/03_conector_24_pines_fuente_desconectado.jpeg)
+![Cables del panel frontal F_PANEL](images/04_cables_panel_frontal_F_PANEL_conectados.jpeg)
+![Interior, vista superior con jaula de disco y fuente](images/06_interior_vista_superior_jaula_disco_y_fuente.jpeg)
 
 
 ## 6. Registro del trabajo - Equipo A
@@ -79,6 +89,29 @@ Registrad unicamente lo que hayais hecho; marcad **N/P** si no procede.
 | Tarjetas de expansion | [x] | [ ] | |
 | Reconexion y orden de cables | [x] | [ ] | |
 | Cierre y limpieza del puesto | [x] | [ ] | |
+
+### Memoria
+![RAM Crucial](images/07_ram_Crucial_2GB_DDR3_etiqueta.jpeg)
+
+### Almacenamiento
+![Jaula de discos extraída con HDD](images/13_jaula_de_discos_extraida_con_HDD.jpeg)
+![HDD, parte trasera con placa y cable SATA](images/14_HDD_Seagate_parte_trasera_placa_y_cable_SATA.jpeg)
+
+### CPU y disipador
+![CPU con pasta térmica vieja](images/09_cpu_en_socket_con_pasta_termica_vieja.jpeg)
+![Limpieza de la pasta térmica con papel](images/10_limpieza_pasta_termica_con_papel.jpeg)
+![CPU limpia](images/12_cpu_Celeron_G1840_limpia_en_socket.jpeg)
+![CPU con pasta térmica aplicada](images/19_cpu_Celeron_G1840_con_pasta_termica_aplicada.jpeg)
+
+### Tarjetas de expansión
+![Tarjeta WLAN PCIe](images/17_tarjeta_WLAN_PCIe_300Mbps.jpeg)
+
+### Cierre y limpieza del puesto
+![Limpieza de polvo con brocha en las ranuras de RAM](images/11_limpieza_polvo_con_brocha_ranuras_RAM.jpeg)
+![Componentes desmontados y organizados](images/16_componentes_desmontados_y_organizados.jpeg)
+
+### Reconexión y orden de cables
+![Interior montado, vista superior](images/20_interior_montado_final_vista_superior.jpeg)
 
 ## 7. Incidencia o reparacion - Equipo A
 
@@ -105,12 +138,7 @@ ________________________________________________________________________
 
 **Encendido autorizado?** [ ] Si  [ ] No
 
-**Resultado / motivo:** ___________________________________________________
-
-________________________________________________________________________
-
-
----
+**Resultado / motivo:** 
 
 ## 9. Identificacion y arranque - Equipo B
 
@@ -133,14 +161,6 @@ ________________________________________________________________________
 **Que es el POST y en que se diferencia de la UEFI y del sistema operativo?**
 
 El POST es la autocomprobacion que hace el equipo al encenderse para verificar que el hardware basico responde. La UEFI es el firmware que inicializa el hardware y busca el sistema que arrancar. El sistema operativo se carga despues y es el que usa la persona.
-
-**Habeis accedido a la UEFI o consultado informacion de ella? Que dato habeis visto?**
-
-________________________________________________________________________
-
-________________________________________________________________________
-
-No cambieis ajustes de UEFI sin indicacion del profesor. Si no podeis acceder, indicadlo.
 
 ## 10. Linux: procesador - `lscpu`
 
